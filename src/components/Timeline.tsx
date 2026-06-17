@@ -1,5 +1,7 @@
+import Reveal from "./Reveal";
 export default function Timeline() {
   return (
+    <Reveal>
     <section className="py-24">
       <div className="max-w-4xl mx-auto">
         <div className="bg-white/5 border border-gray-800 rounded-3xl p-8">
@@ -17,5 +19,6 @@ export default function Timeline() {
         </div>
       </div>
     </section>
+    </Reveal>
   );
 }

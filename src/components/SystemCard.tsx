@@ -9,23 +9,23 @@ export default function SystemCard() {
 
       <div className="space-y-3 text-gray-300">
         <div className="flex justify-between">
-          <span>Education</span>
-          <span className="text-green-400">ONLINE</span>
+          <span>Current Stage</span>
+          <span className="text-green-400">B.E CSE</span>
         </div>
 
         <div className="flex justify-between">
-          <span>Projects</span>
-          <span className="text-green-400">ACTIVE</span>
-        </div>
-
-        <div className="flex justify-between">
-          <span>Internship</span>
-          <span className="text-green-400">COMPLETE</span>
+          <span>Building</span>
+          <span className="text-green-400">New Projects</span>
         </div>
 
         <div className="flex justify-between">
           <span>Learning</span>
-          <span className="text-green-400">ONGOING</span>
+          <span className="text-green-400">Cloud & DevOps</span>
+        </div>
+
+        <div className="flex justify-between">
+          <span>Target Role</span>
+          <span className="text-green-400">Software Engineer</span>
         </div>
       </div>
 
@@ -37,15 +37,15 @@ export default function SystemCard() {
 
       <div className="flex flex-wrap gap-2 mt-3">
         <span className="px-3 py-1 bg-blue-500/20 rounded-full text-sm">
-          Software
-        </span>
-
-        <span className="px-3 py-1 bg-blue-500/20 rounded-full text-sm">
           AI
         </span>
 
         <span className="px-3 py-1 bg-blue-500/20 rounded-full text-sm">
           Cloud
+        </span>
+
+        <span className="px-3 py-1 bg-blue-500/20 rounded-full text-sm">
+          DevOps
         </span>
 
         <span className="px-3 py-1 bg-blue-500/20 rounded-full text-sm">

@@ -1,5 +1,7 @@
+import Reveal from "./Reveal";
 export default function About() {
   return (
+    <Reveal>
     <section
       id="about"
       className="py-28"
@@ -30,5 +32,6 @@ export default function About() {
         </div>
       </div>
     </section>
+    </Reveal>
   );
 }

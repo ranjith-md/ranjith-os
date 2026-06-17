@@ -1,7 +1,7 @@
 export const profile = {
   name: "Ranjith B",
-  title: "Computer Science Engineer",
-  tagline: "SOFTWARE • AI • CLOUD",
+  title: "Aspiring Software Engineer",
+  tagline: "SOFTWARE ENGINEERING • AI • CLOUD",
 
   location: "Chennai, India",
 
@@ -12,9 +12,9 @@ export const profile = {
   photo: "/profile.png",
 
   summary:
-    "Aspiring Software Engineer and Computer Science student with a Diploma in Computer Science and currently pursuing a B.E. in Computer Science Engineering. Passionate about Cloud, DevOps, Linux, Databases and emerging technologies.",
+    "Computer Science student focused on software engineering, AI-powered applications, cloud technologies, and modern development practices. Passionate about building innovative solutions and continuously learning emerging technologies.",
 
-  careerGoal: "Software Engineer",
+  careerGoal: "Software Engineer | AI & Cloud Enthusiast",
 };
 
 export const skills = {
@@ -33,18 +33,25 @@ export const skills = {
 
   mobile: [
     "Flutter",
+    "Android Studio",
   ],
 
   systems: [
-    "Linux",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Django",
+    "OpenAI API",
+    "OCR",
   ],
 
   professional: [
     "Problem Solving",
     "Leadership",
-    "Teamwork",
     "Communication",
+    "Teamwork",
     "Critical Thinking",
+    "Creativity",
     "Time Management",
   ],
 };
@@ -53,11 +60,17 @@ export const projects = [
   {
     title: "AI Image Generation Platform",
 
-    description:
-      "AI-powered image generation platform that creates images from text prompts using OpenAI APIs.",
+    category: "Artificial Intelligence",
 
-    technologies:
-      "Python • Django • OpenAI API • AI",
+    description:
+      "Developed an AI-powered platform that generates images from text prompts using OpenAI APIs and backend processing.",
+
+    technologies: [
+      "Python",
+      "Django",
+      "OpenAI API",
+      "AI",
+    ],
 
     featured: true,
   },
@@ -65,11 +78,17 @@ export const projects = [
   {
     title: "RoleFit",
 
-    description:
-      "AI-powered skill assessment and career guidance system designed to improve employability and career readiness.",
+    category: "AI Career Platform",
 
-    technologies:
-      "AI • User Research • Design Thinking",
+    description:
+      "AI-driven skill assessment and career guidance platform designed to improve employability and career readiness.",
+
+    technologies: [
+      "AI",
+      "User Research",
+      "Design Thinking",
+      "Leadership",
+    ],
 
     featured: true,
   },
@@ -77,11 +96,17 @@ export const projects = [
   {
     title: "Image to Text Recognition App",
 
-    description:
-      "Flutter application that extracts text from images using OCR technology.",
+    category: "Mobile Application",
 
-    technologies:
-      "Flutter • Dart • OCR",
+    description:
+      "Flutter application that extracts text from images using OCR technology and converts it into editable digital content.",
+
+    technologies: [
+      "Flutter",
+      "Dart",
+      "OCR",
+      "Image Processing",
+    ],
 
     featured: false,
   },
@@ -89,11 +114,17 @@ export const projects = [
   {
     title: "Speech to Text & Text to Speech",
 
-    description:
-      "Voice-enabled application that converts speech to text and text to speech.",
+    category: "Accessibility Application",
 
-    technologies:
-      "Flutter • Dart • TTS • APIs",
+    description:
+      "Voice-enabled Flutter application that converts speech into text and text into speech using voice processing APIs.",
+
+    technologies: [
+      "Flutter",
+      "Dart",
+      "Speech Recognition",
+      "TTS",
+    ],
 
     featured: false,
   },
@@ -102,50 +133,57 @@ export const projects = [
 export const internships = [
   {
     company: "Flycon Tech",
-
     role: "AI Programming Intern",
-
     duration: "Nov 2024 - Dec 2024",
+
+    tools: [
+      "Python",
+      "AI Frameworks",
+    ],
+
+    highlights: [
+      "Worked on Python-based AI programming concepts",
+      "Explored automation and problem-solving techniques",
+      "Learned AI workflows and development practices",
+    ],
   },
 
   {
     company: "Vimkes Technologies",
-
     role: "Web Development Intern",
-
     duration: "May 2024 - Jun 2024",
+
+    tools: [
+      "HTML",
+      "CSS",
+      "Git",
+      "GitHub",
+      "VS Code",
+    ],
+
+    highlights: [
+      "Developed responsive web pages",
+      "Worked on frontend design",
+      "Learned web development workflows",
+    ],
   },
 
   {
     company: "Flycom Tech",
-
-    role: "Mobile App Development Intern",
-
+    role: "Mobile Application Development Intern",
     duration: "Nov 2023 - Dec 2023",
-  },
-];
 
-export const education = [
-  {
-    title: "B.E. Computer Science Engineering",
+    tools: [
+      "Flutter",
+      "Dart",
+      "Android Studio",
+      "Git",
+    ],
 
-    institution:
-      "Sri Sairam Engineering College",
-
-    duration:
-      "2025 - 2028",
-  },
-
-  {
-    title: "Diploma in Computer Science",
-
-    institution:
-      "Sri Sairam Polytechnic College",
-
-    duration:
-      "2022 - 2025",
-
-    score:
-      "86%",
+    highlights: [
+      "Learned Flutter development",
+      "Explored mobile UI/UX principles",
+      "Worked on mobile application workflows",
+    ],
   },
 ];
